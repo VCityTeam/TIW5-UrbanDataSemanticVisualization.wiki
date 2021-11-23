@@ -30,3 +30,5 @@ Sprints
           * SPARQL : est un langage de requête qui permet de rechercher, d'ajouter, de modifier ou de supprimer des données RDF disponibles à travers Internet,de récupérer et manipuler ces données .Un cas d'utilisation de SPARQL dans notre projet,la récupération et la coloration d'un bâtiment.
 
           * D3.js : est une bibliothèque graphique JavaScript utile pour la visualisation de données. Elle permet de créer, sélectionner et modifier des éléments. Et donc ,pour Visualiser le graphe qui représente des nœuds dont chaque nœud correspond à un bâtiment on a opté pour cette bibliothèque.
+
+![test](https://github.com/VCityTeam/DA-POM-VilleUnity/raw…ation/screenshots/img_rapport/exemple_texture.jpg)
