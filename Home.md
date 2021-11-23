@@ -19,6 +19,7 @@ Sprints
                              Discord pour les échanges 
                              Google Drive comme outil de collaboration de rédaction
                              Github pour la gestion de version et l’affectation des tâches:
+![sprint backlog](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/backlog.png)
    Workflow adopté:
 ![git work flow](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/GitFlow-git-workflow-2.png)
 
