@@ -23,7 +23,7 @@ Sprints
                              Github pour la gestion de version et l’affectation des tâches:
    Workflow adopté:
 
- ## 3 - Travail réalisé :
+ ## 3. Travail réalisé :
  ###    A- Les outils :
           * UD-Viz : est une librairie JavaScript qui permette d'analyser, de visualiser et d’interagir avec des données urbaines en 3D, elle est basée    sur iTowns(un Framework basé sur three.js , écrit en Javascript/WebGL et permet la visualisation de données géospatiales dans un environnement 3D). Par exemple on peut visualiser la ville de Lyon en 3D.Plus que cela, et dans notre cas on va utiliser Ud-Viz pour ajouter une dimension supplémentaire c’est l’affichage des données sémantiques. Avec cette fonctionnalité, on aura la possibilité D’observer les différentes représentations des données urbaines de Lyon dans un axe temporel par exemple on peut visualiser les données en 2021,2020,2019...
 
