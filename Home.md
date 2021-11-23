@@ -1,5 +1,6 @@
 Welcome to the TIW5-UrbanDataSemanticVisualization wiki!
-**# Cahier de charge**
+
+# Cahier de charge
   ##  1. Contexte général du projet et problématique
   ###    A- Introduction
     Dans le cadre de la formation M2 Technologie de l’information et web à l’université Claude Bernard Lyon1, nous sommes amenés étant des étudiants en formation initiale à réaliser un projet, c’est dans ce cadre s’inscrit l’UE projet TW5. Ce projet sera encadré par Diego et Corentin, deux doctorants chercheurs dans le cadre de ce projet.
@@ -9,30 +10,22 @@ L’objectif du projet est la visualisation sémantique de la ville de Lyon avec
  ###    C- Problématique
     Les véritables défis de notre vision résident dans les versions de chaque instance de la ville, en effet, toute instance de la ville visualisée a tendance à changer dans le temps, elles peuvent être améliorées ou dégradées, donc, la difficulté est comment garder le suivi de ces instances au fil du temps afin de pouvoir visualiser les différents scénarios selon les versions existantes et/ou imaginées. De plus, les données à notre disposition sont dans leur format brute, elles doivent être transformées pour être manipulées pour des fins géographiques. Aussi, l’affichage des données sémantiques pour chaque lieu peut être compliqué.
  ## 2. Méthodologie de travail
- ###    C- Gestion de projet
+ ###    A- Gestion de projet
     La méthodologie de travail adoptée est une méthodologie agile, on va utiliser donc la méthode SCRUM pour la gestion du projet:
 Sprints
 
-Nous aurons un sprint de 15 jours ou plus
-Daily meetings
-Il ne sera pas fait chaque jour vu les contraintes de l’emploi du temps
-Sprint rétrospectif
-Il sera programmé le mercredi 11h avec l’encadrant
-Sprint review
-Il sera programmé au sein de l’équipe pour mettre le point sur les difficultés rencontrées et proposer d' éventuelles améliorations
-B- Outils de travail
 
+ ### B- Outils de travail
     Les outils utilisés sont:
+                             Discord pour les échanges 
+                             Google Drive comme outil de collaboration de rédaction
+                             Github pour la gestion de version et l’affectation des tâches:
+   Workflow adopté:
 
-Discord pour les échanges 
-Google Drive comme outil de collaboration de rédaction
-Github pour la gestion de version et l’affectation des tâches:
-Gestion de version, Workflow adopté:
-3 - Travail réalisé :
-Les outils :
-UD-Viz : UD-Viz est une librairie JavaScript qui permette d'analyser, de visualiser et d’interagir avec des données urbaines en 3D, elle est basée sur iTowns(un Framework basé sur three.js , écrit en Javascript/WebGL et permet la visualisation de données géospatiales dans un environnement 3D). Par exemple on peut visualiser la ville de Lyon en 3D.
+ ## 3 - Travail réalisé :
+       Les outils :
+* UD-Viz : UD-Viz est une librairie JavaScript qui permette d'analyser, de visualiser et d’interagir avec des données urbaines en 3D, elle est basée sur iTowns(un Framework basé sur three.js , écrit en Javascript/WebGL et permet la visualisation de données géospatiales dans un environnement 3D). Par exemple on peut visualiser la ville de Lyon en 3D.
 Plus que cela, et dans notre cas on va utiliser Ud-Viz pour ajouter une dimension supplémentaire c’est l’affichage des données sémantiques. Avec cette fonctionnalité, on aura la possibilité D’observer les différentes représentations des données urbaines de Lyon dans un axe temporel par exemple on peut visualiser les données en 2021,2020,2019...
-
-SPARQL : 
+* SPARQL : 
 
 
