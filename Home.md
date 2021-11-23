@@ -31,4 +31,4 @@ Sprints
 
           * D3.js : est une bibliothèque graphique JavaScript utile pour la visualisation de données. Elle permet de créer, sélectionner et modifier des éléments. Et donc ,pour Visualiser le graphe qui représente des nœuds dont chaque nœud correspond à un bâtiment on a opté pour cette bibliothèque.
 
-![test](https://github.com/VCityTeam/DA-POM-VilleUnity/raw…ation/screenshots/img_rapport/exemple_texture.jpg)
+![test](https://raw.githubusercontent.com/VCityTeam/DA-POM-VilleUnity/main/documentation/screenshots/img_rapport/exemple_texture.jpg)
