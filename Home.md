@@ -32,7 +32,7 @@ Gestion de version, Workflow adopté:
 Les outils :
 UD-Viz : UD-Viz est une librairie JavaScript qui permette d'analyser, de visualiser et d’interagir avec des données urbaines en 3D, elle est basée sur iTowns(un Framework basé sur three.js , écrit en Javascript/WebGL et permet la visualisation de données géospatiales dans un environnement 3D). Par exemple on peut visualiser la ville de Lyon en 3D.
 Plus que cela, et dans notre cas on va utiliser Ud-Viz pour ajouter une dimension supplémentaire c’est l’affichage des données sémantiques. Avec cette fonctionnalité, on aura la possibilité D’observer les différentes représentations des données urbaines de Lyon dans un axe temporel par exemple on peut visualiser les données en 2021,2020,2019...
-
+![git work flow](https://www.google.com/imgres?imgurl=https%3A%2F%2Fbuddy.works%2Fblog%2Fimages%2Fgitflow.png&imgrefurl=https%3A%2F%2Fbuddy.works%2Fblog%2F5-types-of-git-workflows&tbnid=vv7FNnzuFg8QKM&vet=12ahUKEwiG-v2Ulq_0AhWQ_IUKHYM1DtIQMygDegUIARDNAQ..i&docid=MPlnJNKmG2KfGM&w=801&h=400&itg=1&q=git%20workflow&ved=2ahUKEwiG-v2Ulq_0AhWQ_IUKHYM1DtIQMygDegUIARDNAQ)
 SPARQL : 
 
 
