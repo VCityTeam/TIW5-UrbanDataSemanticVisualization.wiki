@@ -31,3 +31,35 @@ Sprints
 
           * D3.js : est une bibliothèque graphique JavaScript utile pour la visualisation de données. Elle permet de créer, sélectionner et modifier des éléments. Et donc ,pour Visualiser le graphe qui représente des nœuds dont chaque nœud correspond à un bâtiment on a opté pour cette bibliothèque.
 
+ ###    B- Objectif:
+ * Déployer une démo en local avec une interface qui affiche des données 3D et sémantiques des bâtiments avec UD-Viz, D3.js, 3DTiles-server et un base de données RDF (Strabon)
+
+ ###    C- Tâches réalisées:
+
+ * Intégrer les données 3DTiles et RDF dans UD-Viz et fournir une façon pour sélectionner un bâtiment à partir d'un identifiant
+
+     On a affiché les données en provenance de Strabon dans Ud-Viz, en tapant une requête dans le champs dédié, on aura des résultats sous forme d'un graphe contenant des nœuds, chaque nœud représente un bâtiment. En cliquant sur l'un des nœuds, le bâtiment associé changera de couleur.
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/3DTilesData.PNG)
+
+ * Fournir plusieurs façons pour visualiser les informations sémantiques relatives à un bâtiment:
+      1. JSON
+
+     Ici, on a fourni une façon pour visualiser les données sémantiques de chaque bâtiment sélectionné en format JSON dans un nouveau champs qu'on a ajouté en dessous du graphe.
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataJSON.PNG)
+
+      2. Tabulaire
+
+    on a ajouté une façon de visualisation et ceci en affichant l'id et le namespace de chaque bâtiment.
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/TabularFormat.PNG)
+
+      3. Graphe
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataGraph.PNG)
+
+ * Importation des nouveaux données du Gratte-Ciel et intégration du Timeline pour visualisation des versions
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/versioning.PNG)
+
