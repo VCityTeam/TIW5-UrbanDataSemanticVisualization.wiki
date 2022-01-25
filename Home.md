@@ -43,19 +43,20 @@ Sprints
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/3DTilesData.PNG)
 
  * Fournir plusieurs façons pour visualiser les informations sémantiques relatives à un bâtiment:
-1. JSON
+* *  JSON
 
     Ici, on a fourni une façon pour visualiser les données sémantiques de chaque bâtiment sélectionné en format JSON dans un nouveau champs qu'on a ajouté en dessous du graphe.
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataJSON.PNG)
 
-1. Tabulaire
+* * Tabulaire
 
     On a ajouté une façon de visualisation et ceci en affichant l'id et le namespace de chaque bâtiment.
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/TabularFormat.PNG)
 
-1. Graphe
+* * Graphe
+
     Dans cette partie, on a opté pour l'affichage en nœuds des données sémantiques des bâtiments, lorsqu'on clique sur un nœud qui représente un bâtiment, ses données s'affichent sous forme de nouveaux nœuds et chacun représente une information relative à ce bâtiment.
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataGraph.PNG)
