@@ -47,7 +47,7 @@ Sprints
 
     Ici, on a fourni une façon pour visualiser les données sémantiques en format JSON. C'est un affichage du résultat JSON pliable qui permet à l'utilisateurs (développeur) une visualisation plus lisible du résultat son de la requête SPARQL. en utilisant la library [JsonRender](https://github.com/caldwell/renderjson).
 
-![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataJSON.PNG)
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/json.PNG)
 
  * Tabulaire
 
