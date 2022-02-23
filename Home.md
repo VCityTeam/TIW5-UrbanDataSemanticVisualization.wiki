@@ -51,7 +51,7 @@ Sprints
 
   * Tabulaire
 
-    On a ajouté une façon de visualisation et ceci en affichant l'id et le namespace de chaque bâtiment.
+     On a ajouté une visualisation tabulaire et ceci en affichant l'id et le namespace de chaque bâtiment dans une table, qui permet de trier les données affichée selon une colonne de la table. l'utilisateur a la possibilité de rechercher par un filtre (colonne) dans les résultats de la table.
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/table-ascending.PNG)
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/table_filter.PNG)
