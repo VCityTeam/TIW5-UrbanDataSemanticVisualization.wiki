@@ -58,9 +58,10 @@ Sprints
  * Graphe
 
     Dans cette partie, on a opté pour l'affichage en nœuds des données sémantiques des bâtiments, lorsqu'on clique sur un nœud qui représente un bâtiment, ses données s'affichent sous forme de nouveaux nœuds et chacun représente une information relative à ce bâtiment.
-![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/data-old.PNG)
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/data-old.png)
 Après, on devait intégrer les données sémantiques de chaque batîment dans le même graphe. Malheureusement, les titres étaient illisibles.
-La solution est d'affecter les couleurs aux liens et on les distingue comme ci-dessus.
+La solution est d'affecter les couleurs aux liens et on les distingue comme ci-dessous.
 
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/graph_updated.PNG)
