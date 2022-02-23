@@ -49,18 +49,23 @@ Sprints
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/json.PNG)
 
- * Tabulaire
+  * Tabulaire
 
     On a ajouté une façon de visualisation et ceci en affichant l'id et le namespace de chaque bâtiment.
 
-![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/TabularFormat.PNG)
-
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/table-ascending.PNG)
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/table_filter.PNG)
  * Graphe
 
     Dans cette partie, on a opté pour l'affichage en nœuds des données sémantiques des bâtiments, lorsqu'on clique sur un nœud qui représente un bâtiment, ses données s'affichent sous forme de nouveaux nœuds et chacun représente une information relative à ce bâtiment.
-
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/DataGraph.PNG)
+Après, on devait intégrer les données sémantiques de chaque batîment dans le même graphe. Malheureusement, les titres étaient illisibles.
+La solution est d'affecter les couleurs aux liens et on les distingue comme ci-dessus.
+
+
+![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/graph_updated.PNG)
  
+
 
  * Importation des nouvelles données du Gratte-Ciel et intégration du Timeline pour la visualisation des versions.
 
