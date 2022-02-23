@@ -77,12 +77,12 @@ Pour pouvoir réaliser cette tâche on doit comprendre tous les composants du mo
 
 Pour le graphe du versioning on doit se focaliser sur le ModelView et le View
 ## ViewModel
-Dans le ViewModel, le [SparqlEndpointResponseProvider.js] adapte les données reçu de Strabon pour les afficher avec D3. Donc il nous faudra une fonction qui crée un objet avec un structure exploitable par D3. 
+Dans le ViewModel, le [SparqlEndpointResponseProvider.js] adapte les données reçu de Strabon pour les afficher avec D3. Donc il nous faut une fonction qui crée un objet avec une structure exploitable par D3. 
 
 notre requête SPARQL nous retourne des données en format triples :
 subject,predicate,object 
 
-Normalement dans l'objet envoyé au D3 tous les sujets et les objets sont représentés par des nœuds et tous leur relations décrit par les predicats sont représentés par des liens.
+Normalement, dans l'objet envoyé au D3 tous les sujets et les objets sont représentés par des nœuds et tous leurs relations décrites par les predicats sont représentés par des liens.
 
 Pour les graphes de versionning c'est les triples des versionTransitions qui garde les liens entre les versions :
 VersionTransition1_2 -> from -> Version1,
