@@ -72,22 +72,24 @@ La solution est d'affecter les couleurs aux liens et on les distingue comme ci-d
 
 ![](https://github.com/VCityTeam/TIW5-UrbanDataSemanticVisualization/blob/master/documentation/screenshots/img_cahier_de_charge/versioning.PNG)
 Dans cette partie, on a pu intégrer des nouvelles données du Gratte-Ciel et le timeline pour la visualisation des versions dans notre application.
-notre tache principale était la réalisation d'un système de versionning de la ville. On a bien compris notre tache, on a discuté tous les points à faire et vue la contrainte de temps on n'a pas pu avoir un livrable.
-Pour réaliser cette tache on doit comprendre tous les composants du module Temporal dans widgets.
+notre tache principale était la réalisation d'un système de versionning de la ville. On a bien compris notre tâche, on a discuté tous les points à faire et vue la contrainte de temps on n'a pas pu avoir un livrable.
+Pour pouvoir réaliser cette tâche on doit comprendre tous les composants du module Temporal dans widgets.
 
-Pour le graphe du versioning on doit se focaliser sur le ModelView et View
+Pour le graphe du versioning on doit se focaliser sur le ModelView et le View
 ## ViewModel
 Dans le ViewModel, le [SparqlEndpointResponseProvider.js] adapte les données reçu de Strabon pour les afficher avec D3. Donc il nous faudra une fonction qui crée un objet avec un structure exploitable par D3. 
 
 notre requête SPARQL nous retourne des données en format triples :
 subject,predicate,object 
 
-Normalement dans l'objet envoyé au D3 tous les sujets et les objets sont convertis en nœuds et tous leur relations décrit par les predicats sont convertis en liens.
+Normalement dans l'objet envoyé au D3 tous les sujets et les objets sont représentés par des nœuds et tous leur relations décrit par les predicats sont représentés par des liens.
 
 Pour les graphes de versionning c'est les triples des versionTransitions qui garde les liens entre les versions :
 VersionTransition1_2 -> from -> Version1,
 VersionTransition1_2 -> to -> Version2,
+Dans ce cas, on peut faire la différence entre une version et une transition entre deux versions par des couleurs.
 
 ## View
 Dans le View il y a au moins deux contributions :
-- un button, nouvelle 'Results Format' pour choisir si on veut afficher le timeline ou le graphe de versionning,ce button devra lancer une requête  affiche le résultat.
+- un button, nouvelle 'Results Format' pour choisir si on veut afficher le timeline ou le graphe de versionning.
+- Ce button devra lancer une requête qui affiche le résultat.
